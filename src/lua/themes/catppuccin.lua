@@ -55,7 +55,7 @@ require("catppuccin").setup({
     color_overrides = {},
     custom_highlights = function(colors)
         return {
-	        TabLineSel =    { bg = colors.flamingo }
+	        TabLineSel =    { bg = colors.lavender }
         }
     end,
     -- highlight_overrides = {

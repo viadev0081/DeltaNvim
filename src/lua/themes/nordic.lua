@@ -9,8 +9,8 @@ require('nordic').setup({
         float = false
     },
 
-    bright_border = true,
-    reduced_blue = true,
+    bright_border = false,
+    reduced_blue = false,
     swap_backgrounds = false,
     
     cursorline = {

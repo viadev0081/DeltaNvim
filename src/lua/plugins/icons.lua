@@ -53,7 +53,12 @@ require'nvim-web-devicons'.setup {
             icon = " ",
             color = "#96C465",
             name = "VimL"
-        }
+        },
+        ["meson.build"] = {
+            icon = "󰝴 ",
+            color = "#CDD6F4",
+            name = "Meson"
+        },
     };
 
     override_by_extension = {
@@ -165,7 +170,7 @@ require'nvim-web-devicons'.setup {
             color = "#CDD6F4",
             name = "Linux"
         },
-        ["bsd"] = {
+        ["freebsd"] = {
             icon = " ",
             color = "#F38BA8",
             name = "FreeBSD"

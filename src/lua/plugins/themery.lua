@@ -10,6 +10,7 @@ require("themery").setup({
         "rose-pine",
         "gruvbox-material",
         "gruvbox",
+        "base16-gruvbox-material-dark-hard",
         "everforest",
         "nordic",
         "kanagawa-dragon",
