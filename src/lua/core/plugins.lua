@@ -110,7 +110,7 @@ require("lazy").setup({
         dependencies = 'nvim-tree/nvim-web-devicons'
     },
 
-    { 'tribela/vim-transparent' },
+ --   { 'tribela/vim-transparent' },
 
     {
         'nvim-lualine/lualine.nvim',

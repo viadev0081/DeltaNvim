@@ -2,12 +2,13 @@ require'nvim-web-devicons'.get_icons()
 
 require'nvim-web-devicons'.setup {
     override = {
-        zsh = {
-            icon = " ",
-            color = "#428850",
-            cterm_color = "65",
-            name = "Zsh"
-        },
+        -- zsh = {
+        --    icon = " ",
+        --    color = "#428850",
+        --    cterm_color = "65",
+        --    name = "Zsh"
+        -- },
+        
         c = {
             icon = " ",
             color = "#74C7EC",
@@ -43,6 +44,18 @@ require'nvim-web-devicons'.setup {
             name = "Gitignore"
         },
 
+        [".zshrc"] = {
+            icon = " ",
+            color = "#8f95ae",
+            name = "ZSH"
+        },
+
+        [".bashrc"] = {
+            icon = " ",
+            color = "#8f95ae",
+            name = "Bash",
+        },
+
         ["Makefile"] = {
             icon = " ",
             color = "#FAB387",
@@ -66,6 +79,18 @@ require'nvim-web-devicons'.setup {
             icon = " ",
             color = "#81e043",
             name = "Log"
+        },
+
+        ["zsh"] = {
+            icon = " ",
+            color = "#8f95ae",
+            name = "ZSH"
+        },
+
+        ["bash"] = {
+            icon = " ",
+            color = "#8f95ae",
+            name = "Bash",
         },
 
         ["asm"] = {

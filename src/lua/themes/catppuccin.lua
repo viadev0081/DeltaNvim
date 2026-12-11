@@ -88,8 +88,8 @@ require("catppuccin").setup({
                 ---@type CtpIntegrationLualineOverride
                 return {
                     normal = { 
-                        a = { bg = colors.lavender, gui = "italic" },
-                        b = { fg = colors.lavender },
+                        a = { bg = colors.blue, gui = "italic" },
+                        b = { fg = colors.blue },
                     }
                 }
             end,
