@@ -1,4 +1,7 @@
-vim.lsp.set_log_level("debug")
+--  |
+--  | -- DEPRECATED!!
+-- \/
+-- vim.lsp.set_log_level("debug")
 
 vim.lsp.enable('clangd')
 vim.lsp.enable('rust-analyzer')

@@ -12,22 +12,22 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 require("lazy").setup({
-	{ 'smoka7/hop.nvim' }, 
+	{ 'smoka7/hop.nvim' },
     {
 	    'nvim-neo-tree/neo-tree.nvim',
-	    branch = "v2.x",
+	    branch = "v3.x",
 	    dependencies = {
-		    'nvim-lua/plenary.nvim', 
+		    'nvim-lua/plenary.nvim',
             'nvim-tree/nvim-web-devicons',
-		    'MunifTanjim/nui.nvim', 
+		    'MunifTanjim/nui.nvim',
             's1n7ax/nvim-window-picker'
 	    }
     },
     { 'akinsho/toggleterm.nvim', version = "*", config = true },
-    { 
-        'nvim-treesitter/nvim-treesitter', 
-        branch = 'master', 
-        lazy = false, 
+    {
+        'nvim-treesitter/nvim-treesitter',
+        branch = 'master',
+        lazy = false,
         build = ":TSUpdate"
     },
     { 'airblade/vim-gitgutter' },
@@ -38,15 +38,15 @@ require("lazy").setup({
         dependencies = {
             'nvim-lua/plenary.nvim',
             -- optional but recommended
-            { 
-                'nvim-telescope/telescope-fzf-native.nvim', 
-                build = 'make' 
+            {
+                'nvim-telescope/telescope-fzf-native.nvim',
+                build = 'make'
             },
         }
     },
 
-    { 
-        'utilyre/barbecue.nvim', 
+    {
+        'utilyre/barbecue.nvim',
         name = "barbecue",
         version = "*",
         dependencies = {
@@ -57,17 +57,17 @@ require("lazy").setup({
 
     -- debug
     { 'mfussenegger/nvim-dap'},
-    { 'rcarriga/nvim-dap-ui', 
+    { 'rcarriga/nvim-dap-ui',
         dependencies = {
-            "mfussenegger/nvim-dap", 
+            "mfussenegger/nvim-dap",
             "nvim-neotest/nvim-nio"
-        } 
+        }
     },
 
     -- themes
     { 'catppuccin/nvim',          name = "catppuccin", },
     -- { 'ellisonleao/gruvbox.nvim', name = "gruvbox" },
-    { "https://gitlab.com/motaz-shokry/gruvbox.nvim", name = "gruvbox" }, 
+    { "https://gitlab.com/motaz-shokry/gruvbox.nvim", name = "gruvbox" },
     -- { 'neanias/everforest-nvim',  version = false, name = "everforest" },
     { 'sainnhe/everforest' },
     { 'AlexvZyl/nordic.nvim'  },
@@ -76,7 +76,7 @@ require("lazy").setup({
     { 'folke/tokyonight.nvim' },
     { 'Shatur/neovim-ayu' },
     { 'f4z3r/gruvbox-material.nvim' },
-    { 
+    {
         'navarasu/onedark.nvim',
         config = function()
             require('onedark').setup {
@@ -97,7 +97,7 @@ require("lazy").setup({
     { 'hrsh7th/nvim-cmp'     },
     { 'sharkdp/fd'           },
 
-    { 
+    {
         'williamboman/mason.nvim',
         build = ":MasonUpdate"
     },
@@ -105,8 +105,8 @@ require("lazy").setup({
     { 'zaldih/themery.nvim' },
     { 'nvim-mini/mini.map', version = '*' },
     {
-        'akinsho/bufferline.nvim', 
-        version = "*", 
+        'akinsho/bufferline.nvim',
+        version = "*",
         dependencies = 'nvim-tree/nvim-web-devicons'
     },
 
@@ -116,7 +116,7 @@ require("lazy").setup({
         'nvim-lualine/lualine.nvim',
         dependencies = { 'nvim-tree/nvim-web-devicons' }
     },
-  
+
     {
         'nvimdev/dashboard-nvim',
         event = 'VimEnter',
